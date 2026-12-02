@@ -1,0 +1,453 @@
+
+.add-size-color-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.add-size-color-main {
+    flex: 1;
+    min-width: 0;
+    margin-left: 260px;
+    padding: 32px;
+    background: #f8fafc;
+}
+
+.add-size-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 28px;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+.add-size-back-button:hover {
+    color: #1d4ed8;
+}
+
+.add-size-page-header {
+    margin-bottom: 24px;
+}
+
+.add-size-eyebrow {
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0 0 8px;
+}
+
+.add-size-page-header h1 {
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.add-size-page-header p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Product information */
+
+.add-size-product-card {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.add-size-product-card div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.add-size-product-card span {
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.add-size-product-card h2 {
+    color: #0f172a;
+    font-size: 17px;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.add-size-product-card strong {
+    color: #334155;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Form card */
+
+.add-size-form-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 26px;
+}
+
+.add-size-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.add-size-section-heading h2 {
+    color: #0f172a;
+    font-size: 18px;
+    margin: 0 0 7px;
+}
+
+.add-size-section-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+.add-size-entry-count {
+    flex-shrink: 0;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Entry rows */
+
+.add-size-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.add-size-row {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    background: #ffffff;
+}
+
+.add-size-row-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.add-size-row-heading strong {
+    color: #334155;
+    font-size: 14px;
+}
+
+.add-size-remove-button {
+    border: none;
+    background: transparent;
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-size-remove-button:hover {
+    color: #991b1b;
+}
+
+.add-size-fields {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.add-size-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.add-size-field label {
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.add-size-field input {
+    width: 100%;
+    box-sizing: border-box;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    color: #0f172a;
+    background: #ffffff;
+    font-size: 13px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.add-size-field input::placeholder {
+    color: #94a3b8;
+}
+
+.add-size-field input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* Add another entry */
+
+.add-size-another-button {
+    margin-top: 20px;
+    width: 100%;
+    min-height: 44px;
+    border: 1px dashed #93c5fd;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.add-size-another-button:hover {
+    background: #dbeafe;
+}
+
+/* Total quantity */
+
+.add-size-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 9px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+.add-size-total div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.add-size-total span {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.add-size-total small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.add-size-total strong {
+    color: #15803d;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* Messages */
+
+.add-size-message {
+    margin-top: 18px;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.add-size-message.error {
+    color: #b91c1c;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.add-size-message.success {
+    color: #166534;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+/* Action buttons */
+
+.add-size-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.add-size-actions button {
+    min-width: 125px;
+    height: 43px;
+    padding: 0 18px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.add-size-cancel-button {
+    background: #ffffff;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.add-size-cancel-button:hover {
+    background: #f1f5f9;
+}
+
+.add-size-save-button {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+}
+
+.add-size-save-button:hover {
+    background: #1d4ed8;
+}
+
+.add-size-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .add-size-product-card {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .add-size-color-main {
+        flex: 1;
+        min-width: 0;
+        padding: 32px 36px 32px 42px;
+        background: #f8fafc;
+    }
+
+    .add-size-form-card {
+        padding: 18px;
+    }
+
+    .add-size-fields {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .add-size-section-heading {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 450px) {
+    .add-size-product-card {
+        grid-template-columns: 1fr;
+    }
+
+    .add-size-page-header h1 {
+        font-size: 23px;
+    }
+
+    .add-size-actions {
+        flex-direction: column-reverse;
+    }
+
+    .add-size-actions button {
+        width: 100%;
+    }
+    .add-size-color-main {
+        padding: 20px 15px;
+    }
+}
+.add-size-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 16px;
+    margin-bottom: 24px;
+    background: #ffffff;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-size-back-button:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #1e293b;
+    transform: translateX(-2px);
+}
+
+.back-button-icon {
+    font-size: 18px;
+    line-height: 1;
+}
+
+
+.add-size-page-header {
+    text-align: center;
+    margin: 20px auto 40px;
+}
+
+.add-size-eyebrow {
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #64748b;
+    margin: 0 0 28px; /* More space below PRODUCT INVENTORY */
+}
+
+.add-size-page-header h1 {
+    font-family: "Manrope", sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+    color: #172554;
+    margin: 0 0 12px;
+}
+
+.add-size-subtitle {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.6;
+}

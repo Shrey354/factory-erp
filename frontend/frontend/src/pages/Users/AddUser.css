@@ -1,0 +1,235 @@
+
+.add-user-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f8f9fb;
+}
+
+.add-user-main {
+  flex: 1;
+  min-width: 0;
+  margin-left: 260px;
+  padding: 32px;
+}
+
+.add-user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.add-user-header h1 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.add-user-header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.back-users-btn {
+  padding: 10px 16px;
+  background: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.back-users-btn:hover {
+  background: #dbeafe;
+}
+
+.add-user-form {
+  max-width: 1000px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.form-section {
+  padding-bottom: 26px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.form-section h2 {
+  margin: 0 0 6px;
+  color: #1f2937;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.form-section > p {
+  margin: 0 0 22px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.add-user-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #374151;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+  color: #1f2937;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.user-status-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.user-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.user-checkbox input {
+  margin-top: 3px;
+  accent-color: #2563eb;
+  width: 16px;
+  height: 16px;
+}
+
+.user-checkbox span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.user-checkbox strong {
+  color: #374151;
+  font-size: 13px;
+}
+
+.user-checkbox small {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.add-user-error {
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.add-user-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-user-btn,
+.save-user-btn {
+  padding: 11px 20px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-user-btn {
+  background: white;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.cancel-user-btn:hover {
+  background: #f3f4f6;
+}
+
+.save-user-btn {
+  background: #2563eb;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+.save-user-btn:hover {
+  background: #1d4ed8;
+}
+
+.save-user-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .add-user-main {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .add-user-main {
+    margin-left: 0;
+    padding: 18px;
+  }
+
+  .add-user-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .add-user-form {
+    padding: 20px;
+  }
+
+  .add-user-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-status-options {
+    flex-direction: column;
+    gap: 18px;
+  }
+}

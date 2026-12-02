@@ -1,0 +1,195 @@
+
+.create-supplier-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.create-supplier-main {
+    flex: 1;
+    min-width: 0;
+    margin-left: 260px;
+    padding: 28px 40px;
+}
+
+.create-supplier-header {
+    display: flex;
+    justify-content: flex-start;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.supplier-back-button {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+    margin-bottom: 18px;
+    background: white;
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.supplier-back-button:hover {
+    background: #dbeafe;
+}
+
+.create-supplier-header h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin: 0 0 8px;
+}
+
+.create-supplier-header p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+}
+
+.supplier-form-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.supplier-form-card h2 {
+    font-size: 18px;
+    color: #1e293b;
+    margin: 0 0 22px;
+}
+
+.supplier-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.supplier-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.supplier-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.supplier-form-group input,
+.supplier-form-group select,
+.supplier-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #334155;
+    background: white;
+    outline: none;
+    font-family: inherit;
+}
+
+.supplier-form-group input:focus,
+.supplier-form-group select:focus,
+.supplier-form-group textarea:focus {
+    border-color: #2563eb;
+}
+
+.supplier-form-group textarea {
+    resize: vertical;
+}
+
+.supplier-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.supplier-active-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.supplier-active-checkbox input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.supplier-active-checkbox label {
+    font-size: 14px;
+    color: #334155;
+    cursor: pointer;
+}
+
+.supplier-form-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 13px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.supplier-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-bottom: 30px;
+}
+
+.supplier-cancel-button,
+.supplier-save-button {
+    padding: 11px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.supplier-cancel-button {
+    background: white;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.supplier-cancel-button:hover {
+    background: #f1f5f9;
+}
+
+.supplier-save-button {
+    background: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+}
+
+.supplier-save-button:hover {
+    background: #1d4ed8;
+}
+
+.supplier-save-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+    .create-supplier-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .supplier-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .supplier-form-group.full-width {
+        grid-column: auto;
+    }
+}

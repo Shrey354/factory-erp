@@ -1,0 +1,263 @@
+
+/* =========================================
+   CHANGE YOUR SIDEBAR COLORS HERE
+========================================= */
+
+:root {
+    --sidebar-bg: #4A5C6A;        /* Sidebar background */
+    --sidebar-text: #cbd5e1;      /* Normal text */
+    --sidebar-hover: #9BA8AB;     /* Hover background */
+    --sidebar-active: #83828A;    /* Active menu background */
+    --sidebar-active-text: #ffffff;
+    --logout-hover: #3b2f32;      /* Logout hover */
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+.sidebar *{
+     font-family: "Manrope", sans-serif !important;
+}
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--sidebar-bg);
+    color: white;
+
+    padding: 24px 14px;
+
+    box-sizing: border-box;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    /* NO SIDE BORDER */
+    border: none;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.sidebar-logo {
+    font-size: 21px;
+    font-weight: 700;
+
+    color: #ffffff;
+
+    padding: 0 12px 28px;
+
+    letter-spacing: -0.3px;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+
+    text-decoration: none;
+
+    color: var(--sidebar-text);
+
+    padding: 11px 12px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: all 0.2s ease;
+}
+
+
+.sidebar-nav a:hover {
+    background: var(--sidebar-hover);
+
+    color: #ffffff;
+}
+
+
+.sidebar-nav a.active {
+    background: var(--sidebar-active);
+
+    color: var(--sidebar-active-text);
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   LOGOUT
+========================================= */
+
+.logout-button {
+    margin-top: auto;
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 11px 12px;
+
+    background: transparent;
+
+    color: var(--sidebar-text);
+
+    cursor: pointer;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-align: left;
+
+    transition: all 0.2s ease;
+}
+
+
+.logout-button:hover {
+    background: var(--logout-hover);
+
+    color: #fca5a5;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.main-content {
+    margin-left: 240px;
+
+    min-height: 100vh;
+
+    padding: 24px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.mobile-menu-button {
+    display: none;
+
+    border: none;
+
+    background: transparent;
+
+    color: #1f2933;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 100%;
+        height: 60px;
+        min-height: 60px;
+
+        padding: 0 16px;
+
+        flex-direction: row;
+        align-items: center;
+
+        border: none;
+    }
+
+    .sidebar-logo {
+        padding: 0;
+
+        font-size: 19px;
+    }
+
+    .sidebar-nav {
+        display: none;
+    }
+
+    .logout-button {
+        display: none;
+    }
+
+    .mobile-menu-button {
+        display: block;
+
+        margin-left: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+
+        padding: 80px 16px 24px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .sidebar {
+        height: 56px;
+        min-height: 56px;
+    }
+
+    .sidebar-logo {
+        font-size: 18px;
+    }
+
+    .main-content {
+        padding: 72px 12px 20px;
+    }
+}

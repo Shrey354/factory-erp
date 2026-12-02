@@ -1,0 +1,188 @@
+
+
+.suppliers-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.suppliers-main {
+    flex: 1;
+    min-width: 0;
+    margin-left: 260px;
+    padding: 28px 40px;
+}
+
+.suppliers-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.suppliers-header h1 {
+    font-size: 28px;
+    margin: 0 0 8px;
+    color: #1e293b;
+}
+
+.suppliers-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.add-supplier-button {
+    background: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.add-supplier-button:hover {
+    background: #dbeafe;
+}
+
+.suppliers-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.suppliers-toolbar {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.supplier-search {
+    flex: 1;
+    min-width: 180px;
+}
+
+.supplier-search,
+.supplier-filter {
+    height: 42px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 0 12px;
+    font-size: 14px;
+    color: #334155;
+    background: white;
+    outline: none;
+}
+
+.supplier-search:focus,
+.supplier-filter:focus {
+    border-color: #2563eb;
+}
+
+.supplier-filter {
+    min-width: 140px;
+    cursor: pointer;
+}
+
+.suppliers-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.suppliers-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.suppliers-table th,
+.suppliers-table td {
+    padding: 15px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.suppliers-table th {
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.suppliers-table td {
+    color: #334155;
+    font-size: 14px;
+}
+
+.supplier-company {
+    font-weight: 600;
+    color: #1e293b !important;
+}
+
+.supplier-status {
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.supplier-status.active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.supplier-status.inactive {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.empty-suppliers {
+    text-align: center !important;
+    padding: 35px !important;
+    color: #64748b !important;
+}
+
+.suppliers-message,
+.suppliers-error {
+    padding: 20px 0;
+}
+
+.suppliers-error {
+    color: #dc2626;
+}
+
+.suppliers-footer {
+    padding-top: 18px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 900px) {
+    .suppliers-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .suppliers-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .supplier-search {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .suppliers-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}
+.suppliers-header h1{
+    transform: translateX(-130px);
+
+}

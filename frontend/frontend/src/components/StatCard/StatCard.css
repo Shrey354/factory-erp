@@ -1,0 +1,23 @@
+.stat-card{
+    background : #ffffff;
+    border : 1px solid #e2e8f0;
+    border-radius : 12px;
+    padding: 22px;
+    box-sizing: border-box;
+}
+.stat-title{
+    margin: 0 0 10px;
+    color: #64748b;
+    font-size: 14px;
+}
+.stat-value{
+    margin: 0;
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 700;
+}
+.stat-description{
+    margin : 8px 0 0;
+    color: #94a3b8;
+    font-size: 12px;
+}
