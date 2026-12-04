@@ -33,6 +33,28 @@ ALLOWED_HOSTS = env.list(
     default = ["localhost","127.0.0.1"],
 )
 
+CSRF_TRUSTED_ORIGINS = env.list(
+    "CSRF_TRUSTED_ORIGINS",
+    default = [],
+)
+
+CORS_ALLOWED_ORIGINS = env.list(
+    "CORS_ALLOWED_ORIGINS",
+    default = ["http://localhost:5178", "http://127.0.0.1:5178"],
+)
+
+
+# Production-only hardening. Cloudflare Tunnel terminates TLS and forwards
+# plain HTTP to the container, so trust its forwarded headers. Skipped under
+# DEBUG so local HTTP development is unaffected.
+if not DEBUG:
+    SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+    USE_X_FORWARDED_HOST = True
+
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+    SECURE_CONTENT_TYPE_NOSNIFF = True
+
 
 # Application definition
 
@@ -181,13 +203,6 @@ REST_FRAMEWORK = {
 
     "PAGE_SIZE": 25,
 }
-
-
-CORS_ALLOWED_ORIGINS = [
-        "http://localhost:5178",
-        "http://127.0.0.1:5178",
-    
-]
 
 
 CELERY_BROKER_URL = env(

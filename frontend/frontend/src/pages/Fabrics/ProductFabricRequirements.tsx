@@ -1,5 +1,5 @@
 
-import { useEffect, useState, FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import Sidebar from "../../components/Sidebar/Sidebar";
 import api from "../../api/axios";
 import "./ProductFabricRequirements.css";

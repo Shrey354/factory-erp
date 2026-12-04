@@ -7,10 +7,6 @@ export interface LoginResponse{
 export async function login(
     username: string,
     password: string,
-)
-export async function login(
-    username: string,
-    password: string,
 ): Promise<LoginResponse>{
 
     const response = 

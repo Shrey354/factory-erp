@@ -774,18 +774,6 @@ export default function ProductionOrderDetails() {
 
                                         <tbody>
                                             {order.material_plans.map((plan) => {
-                                                    const shortage = Math.max(
-                                                        Number(plan.planned_quantity) - Number(plan.current_stock),
-                                                        0
-                                                    );
-
-                                                    const hasShortage = shortage > 0;
-                                                    const returnableQuantity =
-                                                        Number(plan.issued_quantity || 0) -
-                                                        Number(plan.returned_quantity || 0) -
-                                                        Number(plan.consumed_quantity || 0) -
-                                                        Number(plan.wasted_quantity || 0);
-
                                                     return (
                                                     <tr key={plan.id}>
                                                         <td>

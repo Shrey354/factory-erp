@@ -40,6 +40,7 @@ interface Product {
     minimum_stock: number;
     is_active: boolean;
     variants: ProductVariant[];
+    total_stock: number;
     available_sizes: string[];
     available_colors: string[];
     stock_status: "IN_STOCK" | "LOW_STOCK" | "OUT_OF_STOCK";
@@ -161,7 +162,7 @@ export default function Products() {
                 "Could not create category.Please try again."
             );
         }finally {
-            setCAtegorySaving(false);
+            setCategorySaving(false);
         }
     }
 

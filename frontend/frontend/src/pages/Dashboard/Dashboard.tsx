@@ -70,7 +70,7 @@ export default function Dashboard() {
                     </div>
                     {loading && (<p>Loading dashboard...</p>)}
                     {error && (<p className="error">{error}</p>)}
-                    {!loading && !error && (
+                    {!loading && !error && dashboard && summary && (
                         <>
                             <div className="kpi-grid">
                                 <div className="kpi-card">

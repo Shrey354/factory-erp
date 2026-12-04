@@ -48,8 +48,8 @@ services:
       - static_volume:/app/staticfiles
       - media_volume:/app/media
 
-    ports:
-      - "8000:8000"
+    expose:
+      - "8000"
 
     env_file:
       - .env
@@ -64,6 +64,21 @@ services:
 
       redis:
         condition: service_started
+
+
+  frontend:
+    build:
+      context: ./frontend/frontend
+    environment:
+      VITE_API_URL: /api
+
+    ports:
+      # Loopback-only by default: Cloudflare Tunnel is the sole public entry.
+      # Set BIND_ADDRESS=0.0.0.0 in .env only if you need LAN access locally.
+      - "${BIND_ADDRESS:-127.0.0.1}:8000:80"
+
+    depends_on:
+      - backend
 
 
 volumes:
