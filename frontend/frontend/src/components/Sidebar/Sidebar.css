@@ -46,6 +46,30 @@
 
 
 /* =========================================
+   TOP BAR (logo + mobile toggle)
+========================================= */
+
+.sidebar-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* =========================================
+   MENU WRAPPER
+========================================= */
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1 1 auto;
+    min-height: 0;
+}
+
+
+/* =========================================
    LOGO
 ========================================= */
 
@@ -171,11 +195,15 @@
 
     background: transparent;
 
-    color: #1f2933;
+    color: #ffffff;
 
-    font-size: 22px;
+    font-size: 24px;
+
+    line-height: 1;
 
     cursor: pointer;
+
+    padding: 6px 8px;
 }
 
 
@@ -203,15 +231,18 @@
 
     .sidebar {
         width: 100%;
+        height: auto;
+        min-height: 0;
+
+        padding: 0;
+
+        display: block;
+    }
+
+    .sidebar-topbar {
         height: 60px;
-        min-height: 60px;
 
         padding: 0 16px;
-
-        flex-direction: row;
-        align-items: center;
-
-        border: none;
     }
 
     .sidebar-logo {
@@ -220,18 +251,39 @@
         font-size: 19px;
     }
 
-    .sidebar-nav {
-        display: none;
-    }
-
-    .logout-button {
-        display: none;
-    }
-
     .mobile-menu-button {
         display: block;
 
         margin-left: auto;
+    }
+
+    /* Dropdown panel, hidden until toggled */
+    .sidebar-menu {
+        display: none;
+
+        position: absolute;
+        top: 60px;
+        left: 0;
+
+        width: 100%;
+
+        background: var(--sidebar-bg);
+
+        padding: 12px 14px 16px;
+
+        box-sizing: border-box;
+
+        max-height: calc(100vh - 60px);
+
+        overflow-y: auto;
+    }
+
+    .sidebar.open .sidebar-menu {
+        display: flex;
+    }
+
+    .sidebar.open .logout-button {
+        margin-top: 12px;
     }
 
     .main-content {
@@ -248,9 +300,14 @@
 
 @media (max-width: 400px) {
 
-    .sidebar {
+    .sidebar-topbar {
         height: 56px;
-        min-height: 56px;
+    }
+
+    .sidebar-menu {
+        top: 56px;
+
+        max-height: calc(100vh - 56px);
     }
 
     .sidebar-logo {
